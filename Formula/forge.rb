@@ -1,9 +1,9 @@
 class Forge < Formula
   desc "Statically typed functional language with an interpreter and a native compiler"
   homepage "https://forgepl.netlify.app/"
-  url "https://github.com/LambdaAK/Forge/releases/download/v0.3.0/forge-macos-arm64.tar.gz"
-  version "0.3.0"
-  sha256 "25ee9d5a731a3fa60b3d9ac759ed4d1f9de83dce7a84b7fad59835c6a0eeb38b"
+  url "https://github.com/LambdaAK/Forge/releases/download/v0.4.0/forge-macos-arm64.tar.gz"
+  version "0.4.0"
+  sha256 "ca59e5438df5a61040e6a37fe6772c2a42032e42c61a7f95342bdd2f464e844b"
   license "MIT"
 
   depends_on arch: :arm64
